@@ -22,5 +22,17 @@
     "locales": "DE",
     "bluesky": "bastacon.bsky.social",
     "twitter": "@bastacon"
+  },
+  {
+    "name": "Update Conference Prague",
+    "url": "https://prague.updateconference.net",
+    "startDate": "2027-11-11",
+    "endDate": "2027-11-12",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://prague.updateconference.net/en/code-of-conduct",
+    "twitter": "@update_conf"
   }
 ]
