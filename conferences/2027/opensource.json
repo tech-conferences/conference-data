@@ -83,5 +83,19 @@
     "cfpUrl": "https://bilgi711.wixforms.com/f/7479128754174821378",
     "cfpEndDate": "2026-10-31",
     "twitter": "@javadayistanbul"
+  },
+  {
+    "name": "Berlin Buzzwords",
+    "url": "https://2027.berlinbuzzwords.de",
+    "startDate": "2027-06-13",
+    "endDate": "2027-06-15",
+    "city": "Berlin",
+    "country": "Germany",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://2027.berlinbuzzwords.de/code-of-conduct/",
+    "cfpUrl": "https://2027.berlinbuzzwords.de/call-for-papers",
+    "cfpEndDate": "2027-02-21",
+    "mastodon": "@floss.social@berlinbuzzwords"
   }
 ]
