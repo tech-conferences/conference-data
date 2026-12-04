@@ -221,5 +221,17 @@
     "country": "Germany",
     "online": true,
     "locales": "EN"
+  },
+  {
+    "name": "nextapp Berlin",
+    "url": "https://www.nextappcon.com",
+    "startDate": "2027-09-29",
+    "endDate": "2027-10-01",
+    "city": "Berlin",
+    "country": "Germany",
+    "online": false,
+    "locales": "EN",
+    "cocUrl": "https://www.nextappcon.com/codeofconduct",
+    "twitter": "@nextappdevcon"
   }
 ]
