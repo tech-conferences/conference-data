@@ -341,5 +341,17 @@
     "bluesky": "droidcon.bsky.social",
     "mastodon": "@droidcon@androiddev.social",
     "twitter": "@droidcon"
+  },
+  {
+    "name": "PC Ricondizionati",
+    "url": "https://www.pc-ricondizionati.com",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-25",
+    "city": "Rome",
+    "country": "Italy",
+    "online": false,
+    "locales": "EN",
+    "cocUrl": "https://www.pc-ricondizionati.com/",
+    "discountCode": "001144"
   }
 ]
