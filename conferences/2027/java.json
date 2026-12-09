@@ -8,6 +8,17 @@
     "locales": "EN"
   },
   {
+    "name": "JavaLand",
+    "url": "http://javaland.eu",
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-03",
+    "city": "Rust",
+    "country": "Germany",
+    "online": true,
+    "locales": "EN,DE",
+    "discountCode": "confs.tech"
+  },
+  {
     "name": "Voxxed Days Amsterdam",
     "url": "https://amsterdam.voxxeddays.com",
     "startDate": "2027-03-31",
