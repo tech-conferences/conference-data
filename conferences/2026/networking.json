@@ -341,5 +341,16 @@
     "bluesky": "droidcon.bsky.social",
     "mastodon": "@droidcon@androiddev.social",
     "twitter": "@droidcon"
+  },
+  {
+    "name": "Australian AI Festival",
+    "url": "https://australianaifestival.com",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-23",
+    "city": "Brisbane",
+    "country": "Australia",
+    "online": false,
+    "locales": "EN",
+    "twitter": "@AustAIFestival"
   }
 ]
