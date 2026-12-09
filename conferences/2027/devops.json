@@ -1,5 +1,16 @@
 [
   {
+    "name": "JavaLand",
+    "url": "https://www.javaland.eu",
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-03",
+    "city": "Rust",
+    "country": "Germany",
+    "online": true,
+    "locales": "EN,DE",
+    "discountCode": "confs.tech"
+  },
+  {
     "name": "BASTA! Spring",
     "url": "https://basta.net/frankfurt",
     "startDate": "2027-03-01",
@@ -10,17 +21,6 @@
     "locales": "DE",
     "bluesky": "bastacon.bsky.social",
     "twitter": "@bastacon"
-  },
-  {
-    "name": "JavaLand",
-    "url": "https://www.javaland.eu",
-    "startDate": "2027-03-01",
-    "endDate": "2027-03-03",
-    "city": "Rust",
-    "country": "Germany",
-    "online": true,
-    "locales": "EN,DE",
-    "discountCode": "confs.tech"
   },
   {
     "name": "DevOpsDay LA",
