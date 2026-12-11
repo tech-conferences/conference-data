@@ -221,5 +221,15 @@
     "country": "Germany",
     "online": true,
     "locales": "EN"
+  },
+  {
+    "name": "Codecamp Cluj-Napoca",
+    "url": "https://codecamp.ro/codecamps/cluj-napoca-2027",
+    "startDate": "2027-11-02",
+    "endDate": "2027-11-02",
+    "city": "Cluj-Napoca",
+    "country": "Romania",
+    "online": false,
+    "locales": "EN"
   }
 ]
