@@ -221,5 +221,15 @@
     "country": "Germany",
     "online": true,
     "locales": "EN"
+  },
+  {
+    "name": "Codecamp Iasi",
+    "url": "https://codecamp.ro/codecamps/iasi-2027",
+    "startDate": "2027-10-28",
+    "endDate": "2027-10-28",
+    "city": "Iasi",
+    "country": "Romania",
+    "online": false,
+    "locales": "EN"
   }
 ]
