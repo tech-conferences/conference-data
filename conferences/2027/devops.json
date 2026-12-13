@@ -1,5 +1,50 @@
 [
   {
+    "name": "Conf42 DevOps",
+    "url": "https://www.conf42.com/devops2027",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-21",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-devops-2027",
+    "cfpEndDate": "2026-12-24"
+  },
+  {
+    "name": "Conf42 FinOps",
+    "url": "https://www.conf42.com/finops2027",
+    "startDate": "2027-02-04",
+    "endDate": "2027-02-04",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-finops-2027",
+    "cfpEndDate": "2027-01-07"
+  },
+  {
+    "name": "Conf42 Software Factory",
+    "url": "https://www.conf42.com/softwarefactory2027",
+    "startDate": "2027-02-18",
+    "endDate": "2027-02-18",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+    "cfpEndDate": "2027-01-21"
+  },
+  {
+    "name": "PLATFORMday New York",
+    "url": "https://platformday.com/2027-nyc-q1/",
+    "startDate": "2027-02-25",
+    "endDate": "2027-02-25",
+    "city": "New York, NY",
+    "country": "U.S.A.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/platformday-2027-nyc-q1",
+    "cfpEndDate": "2027-01-28"
+  },
+  {
     "name": "JavaLand",
     "url": "https://www.javaland.eu",
     "startDate": "2027-03-01",
@@ -23,6 +68,17 @@
     "twitter": "@bastacon"
   },
   {
+    "name": "Conf42 DevSecOps",
+    "url": "https://www.conf42.com/devsecops2027",
+    "startDate": "2027-03-18",
+    "endDate": "2027-03-18",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-devsecops-2027",
+    "cfpEndDate": "2027-02-18"
+  },
+  {
     "name": "DevOpsDay LA",
     "url": "https://devopsdays.org/events/2027-los-angeles",
     "startDate": "2027-04-02",
@@ -37,6 +93,41 @@
     "twitter": "@socaldevops"
   },
   {
+    "name": "Conf42 Infrastructure as Code",
+    "url": "https://www.conf42.com/iac2027",
+    "startDate": "2027-04-08",
+    "endDate": "2027-04-08",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-iac-2027",
+    "cfpEndDate": "2027-03-11"
+  },
+  {
+    "name": "PLATFORMday San Francisco",
+    "url": "https://platformday.com/2027-san-francisco-q2/",
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-15",
+    "city": "San Francisco, CA",
+    "country": "U.S.A.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/platformday-2027-san-francisco-q2",
+    "cfpEndDate": "2027-03-18"
+  },
+  {
+    "name": "PLATFORMday London",
+    "url": "https://platformday.com/2027-london-q2/",
+    "startDate": "2027-05-13",
+    "endDate": "2027-05-13",
+    "city": "London",
+    "country": "U.K.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/platformday-2027-london-q2",
+    "cfpEndDate": "2027-04-15"
+  },
+  {
     "name": "DevOpsCon San Diego",
     "url": "https://devopscon.io/san-diego",
     "startDate": "2027-05-24",
@@ -47,6 +138,17 @@
     "locales": "EN",
     "bluesky": "devopscon.bsky.social",
     "twitter": "@devops_con"
+  },
+  {
+    "name": "Conf42 Database DevOps",
+    "url": "https://www.conf42.com/dbd2027",
+    "startDate": "2027-05-27",
+    "endDate": "2027-05-27",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-dbd-2027",
+    "cfpEndDate": "2027-04-29"
   },
   {
     "name": "API Conference London",
@@ -98,6 +200,17 @@
     "twitter": "@devops_con"
   },
   {
+    "name": "Conf42 Feature Flags",
+    "url": "https://www.conf42.com/featureflags2027",
+    "startDate": "2027-06-24",
+    "endDate": "2027-06-24",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-featureflags-2027",
+    "cfpEndDate": "2027-05-27"
+  },
+  {
     "name": "BASTA! Fall",
     "url": "https://basta.net/mainz",
     "startDate": "2027-09-27",
@@ -108,5 +221,27 @@
     "locales": "DE",
     "bluesky": "bastacon.bsky.social",
     "twitter": "@bastacon"
+  },
+  {
+    "name": "Conf42 Platform Engineering",
+    "url": "https://www.conf42.com/platform2027",
+    "startDate": "2027-11-18",
+    "endDate": "2027-11-18",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-platform-2027",
+    "cfpEndDate": "2027-10-21"
+  },
+  {
+    "name": "Conf42 Software Delivery",
+    "url": "https://www.conf42.com/softwaredelivery2027",
+    "startDate": "2027-12-02",
+    "endDate": "2027-12-02",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+    "cfpEndDate": "2027-11-04"
   }
 ]
