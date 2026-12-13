@@ -1,5 +1,64 @@
 [
   {
+    "name": "SREday Warsaw",
+    "url": "https://sreday.com/2027-warsaw-q1/",
+    "startDate": "2027-02-24",
+    "endDate": "2027-02-24",
+    "city": "Warsaw",
+    "country": "Poland",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/sreday-2027-warsaw-q1",
+    "cfpEndDate": "2027-01-27"
+  },
+  {
+    "name": "SREday New York",
+    "url": "https://sreday.com/2027-nyc-q1/",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "city": "New York, NY",
+    "country": "U.S.A.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/sreday-2027-nyc-q1",
+    "cfpEndDate": "2027-01-29"
+  },
+  {
+    "name": "Conf42 Site Reliability Engineering (SRE)",
+    "url": "https://www.conf42.com/sre2027",
+    "startDate": "2027-03-04",
+    "endDate": "2027-03-04",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-sre-2027",
+    "cfpEndDate": "2027-02-04"
+  },
+  {
+    "name": "SREday London",
+    "url": "https://sreday.com/2027-london-q1/",
+    "startDate": "2027-03-18",
+    "endDate": "2027-03-18",
+    "city": "London",
+    "country": "U.K.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/sreday-2027-london-q1",
+    "cfpEndDate": "2027-02-18"
+  },
+  {
+    "name": "SREday San Francisco",
+    "url": "https://sreday.com/2027-san-francisco-q2/",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-16",
+    "city": "San Francisco, CA",
+    "country": "U.S.A.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/sreday-2027-san-francisco-q2",
+    "cfpEndDate": "2027-03-19"
+  },
+  {
     "name": "DevOpsCon San Diego",
     "url": "https://devopscon.io/san-diego",
     "startDate": "2027-05-24",
@@ -36,6 +95,18 @@
     "twitter": "@devops_con"
   },
   {
+    "name": "SREday Katowice",
+    "url": "https://sreday.com/2027-katowice-q2/",
+    "startDate": "2027-06-09",
+    "endDate": "2027-06-09",
+    "city": "Katowice",
+    "country": "Poland",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/sreday-2027-katowice-q2",
+    "cfpEndDate": "2027-03-09"
+  },
+  {
     "name": "DevOpsCon Berlin",
     "url": "https://devopscon.io/berlin",
     "startDate": "2027-06-14",
@@ -46,5 +117,16 @@
     "locales": "EN",
     "bluesky": "devopscon.bsky.social",
     "twitter": "@devops_con"
+  },
+  {
+    "name": "Conf42 Chaos Engineering",
+    "url": "https://www.conf42.com/chaos2027",
+    "startDate": "2027-12-16",
+    "endDate": "2027-12-16",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-chaos-2027",
+    "cfpEndDate": "2027-11-18"
   }
 ]

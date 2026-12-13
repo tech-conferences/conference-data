@@ -20,6 +20,17 @@
     "locales": "EN"
   },
   {
+    "name": "Conf42 DevSecOps",
+    "url": "https://www.conf42.com/devsecops2027",
+    "startDate": "2027-03-18",
+    "endDate": "2027-03-18",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-devsecops-2027",
+    "cfpEndDate": "2027-02-18"
+  },
+  {
     "name": "SunSecCon",
     "url": "https://www.sunseccon.org/2027",
     "startDate": "2027-04-01",
@@ -68,6 +79,17 @@
     "online": true,
     "locales": "EN",
     "twitter": "@ITSecSummit"
+  },
+  {
+    "name": "Conf42 Software Supply Chain Security",
+    "url": "https://www.conf42.com/supplychain2027",
+    "startDate": "2027-08-19",
+    "endDate": "2027-08-19",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-supplychain-2027",
+    "cfpEndDate": "2027-07-22"
   },
   {
     "name": "IT Security Summit Munich",

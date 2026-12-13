@@ -58,6 +58,18 @@
     "twitter": "@bastacon"
   },
   {
+    "name": "LLMday New York",
+    "url": "https://llmday.com/2027-nyc-q1/",
+    "startDate": "2027-03-02",
+    "endDate": "2027-03-02",
+    "city": "New York, NY",
+    "country": "U.S.A.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/llmday-2027-nyc-q1",
+    "cfpEndDate": "2027-02-02"
+  },
+  {
     "name": "Mountain Camp",
     "url": "https://drupalmountaincamp.ch",
     "startDate": "2027-03-02",
@@ -201,6 +213,17 @@
     "twitter": "@cityjsconf"
   },
   {
+    "name": "Conf42 Tokenomics",
+    "url": "https://www.conf42.com/tokenomics2027",
+    "startDate": "2027-04-22",
+    "endDate": "2027-04-22",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-tokenomics-2027",
+    "cfpEndDate": "2027-03-25"
+  },
+  {
     "name": "Enterprise AI Summit",
     "url": "https://events.itrevolution.com/2027-portland/",
     "startDate": "2027-05-05",
@@ -211,6 +234,17 @@
     "locales": "EN"
   },
   {
+    "name": "Conf42 Agent DLC",
+    "url": "https://www.conf42.com/agentdlc2027",
+    "startDate": "2027-05-13",
+    "endDate": "2027-05-13",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-agentdlc-2027",
+    "cfpEndDate": "2027-04-15"
+  },
+  {
     "name": "GITEX AI SERBIA",
     "url": "https://www.gitexserbia.com",
     "startDate": "2027-05-26",
@@ -219,6 +253,17 @@
     "country": "Serbia",
     "online": false,
     "locales": "EN"
+  },
+  {
+    "name": "Conf42 Database DevOps",
+    "url": "https://www.conf42.com/dbd2027",
+    "startDate": "2027-05-27",
+    "endDate": "2027-05-27",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-dbd-2027",
+    "cfpEndDate": "2027-04-29"
   },
   {
     "name": "AI Con USA",
@@ -255,6 +300,29 @@
     "locales": "EN",
     "bluesky": "devopscon.bsky.social",
     "twitter": "@devops_con"
+  },
+  {
+    "name": "Conf42 AI Governance",
+    "url": "https://www.conf42.com/aigovernance2027",
+    "startDate": "2027-06-10",
+    "endDate": "2027-06-10",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-aigovernance-2027",
+    "cfpEndDate": "2027-05-13"
+  },
+  {
+    "name": "LLMday New York",
+    "url": "https://llmday.com/2027-nyc-q2/",
+    "startDate": "2027-06-10",
+    "endDate": "2027-06-10",
+    "city": "New York, NY",
+    "country": "U.S.A.",
+    "online": false,
+    "locales": "EN",
+    "cfpUrl": "https://cfp.ninja/e/llmday-2027-nyc-q2",
+    "cfpEndDate": "2027-05-13"
   },
   {
     "name": "AI in Production",
@@ -318,6 +386,17 @@
     "locales": "EN"
   },
   {
+    "name": "Conf42 AI Evals",
+    "url": "https://www.conf42.com/aievals2027",
+    "startDate": "2027-09-09",
+    "endDate": "2027-09-09",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-aievals-2027",
+    "cfpEndDate": "2027-08-12"
+  },
+  {
     "name": "Annual Global Summit on Robotics, AI and Machine Learning",
     "url": "https://vividglobalsummits.com/2027/agsrobot",
     "startDate": "2027-09-15",
@@ -326,6 +405,17 @@
     "country": "Italy",
     "online": false,
     "locales": "EN"
+  },
+  {
+    "name": "Conf42 AI Agents",
+    "url": "https://www.conf42.com/agents2027",
+    "startDate": "2027-09-23",
+    "endDate": "2027-09-23",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-agents-2027",
+    "cfpEndDate": "2027-08-26"
   },
   {
     "name": "BASTA! Fall",
@@ -338,6 +428,17 @@
     "locales": "DE",
     "bluesky": "bastacon.bsky.social",
     "twitter": "@bastacon"
+  },
+  {
+    "name": "Conf42 Context Engineering",
+    "url": "https://www.conf42.com/context2027",
+    "startDate": "2027-10-14",
+    "endDate": "2027-10-14",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.conf42.com/code-of-conduct",
+    "cfpUrl": "https://cfp.ninja/e/conf42-context-2027",
+    "cfpEndDate": "2027-09-16"
   },
   {
     "name": "Artificial Intelligence",
