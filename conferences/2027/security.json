@@ -49,6 +49,18 @@
     "cfpEndDate": "2026-12-31"
   },
   {
+    "name": "CONFidence",
+    "url": "https://confidence-conference.org",
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-25",
+    "city": "Kraków",
+    "country": "Poland",
+    "online": false,
+    "locales": "EN,PL",
+    "cocUrl": "https://confidence-conference.org/code-of-conduct",
+    "twitter": "@CONFidenceConf"
+  },
+  {
     "name": "International Conference on Cybersecurity, AI & Future Digital Infrastructure",
     "url": "https://cyberfuture2027.com",
     "startDate": "2027-06-09",
