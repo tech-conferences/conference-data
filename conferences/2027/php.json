@@ -43,6 +43,21 @@
     "twitter": "@phpconference"
   },
   {
+    "name": "CMS Conf",
+    "url": "http://cmsconf.com",
+    "startDate": "2027-09-23",
+    "endDate": "2027-09-25",
+    "city": "Gdynia",
+    "country": "Poland",
+    "online": false,
+    "locales": "EN,PL",
+    "offersSignLanguageOrCC": true,
+    "cocUrl": "https://cmsconf.com/legal/code-of-conduct/",
+    "cfpUrl": "https://cmsconf.com/call-for-papers",
+    "cfpEndDate": "2027-04-30",
+    "twitter": "@cmsconf_"
+  },
+  {
     "name": "International PHP Conference Munich",
     "url": "https://phpconference.com/munich",
     "startDate": "2027-11-15",
