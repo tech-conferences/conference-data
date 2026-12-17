@@ -318,6 +318,19 @@
     "locales": "EN"
   },
   {
+    "name": "IT-GRC-Kongress",
+    "url": "https://www.grc-kongress.de",
+    "startDate": "2027-06-22",
+    "endDate": "2027-06-23",
+    "city": "Mannheim",
+    "country": "Germany",
+    "online": false,
+    "locales": "DE",
+    "cocUrl": "https://www.grc-kongress.de/code_of_conduct.php",
+    "cfpUrl": "https://www.grc-kongress.de/cfp.php",
+    "cfpEndDate": "2026-12-31"
+  },
+  {
     "name": "Annual Global Summit on Robotics, AI and Machine Learning",
     "url": "https://vividglobalsummits.com/2027/agsrobot",
     "startDate": "2027-09-15",
