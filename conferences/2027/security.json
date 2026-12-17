@@ -70,6 +70,19 @@
     "twitter": "@ITSecSummit"
   },
   {
+    "name": "IT-GRC-Kongress",
+    "url": "https://www.grc-kongress.de",
+    "startDate": "2027-06-22",
+    "endDate": "2027-06-23",
+    "city": "Mannheim",
+    "country": "Germany",
+    "online": false,
+    "locales": "DE",
+    "cocUrl": "https://www.grc-kongress.de/code_of_conduct.php",
+    "cfpUrl": "https://www.grc-kongress.de/cfp.php",
+    "cfpEndDate": "2026-12-31"
+  },
+  {
     "name": "IT Security Summit Munich",
     "url": "https://it-security-summit.com/munich",
     "startDate": "2027-12-06",
