@@ -46,6 +46,20 @@
     "locales": "EN"
   },
   {
+    "name": "CERN PGDay",
+    "url": "https://www.swisspug.org/cern-pgday-2027.html",
+    "startDate": "2027-02-12",
+    "endDate": "2027-02-12",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "online": true,
+    "locales": "EN",
+    "cocUrl": "https://www.postgresql.org/about/policies/coc/",
+    "cfpUrl": "https://indico.cern.ch/event/1720940/abstracts",
+    "cfpEndDate": "2026-11-08",
+    "mastodon": "@swisspug@fosstodon.org"
+  },
+  {
     "name": "BASTA! Spring",
     "url": "https://basta.net/frankfurt",
     "startDate": "2027-03-01",
