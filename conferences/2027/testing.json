@@ -51,5 +51,17 @@
     "cfpUrl": "https://conference.eurostarsoftwaretesting.com/call-for-submissions",
     "cfpEndDate": "2026-09-30",
     "twitter": "@esconfes"
+  },
+  {
+    "name": "Tokyo Test Fest",
+    "url": "https://tokyotestfest.com",
+    "startDate": "2027-11-11",
+    "endDate": "2027-11-12",
+    "city": "Tokyo",
+    "country": "Japan",
+    "online": false,
+    "locales": "EN,JA",
+    "cocUrl": "https://tokyotestfest.com/code_of_conduct/",
+    "twitter": "@tokyotestfest"
   }
 ]
